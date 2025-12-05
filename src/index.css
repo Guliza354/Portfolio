@@ -1,0 +1,32 @@
+/* body и html растягиваем на всю высоту и делаем фон на всю страницу */
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: radial-gradient(circle at top, #4b0082, #0b0014); /* фиолетово-черный градиент */
+  color: white;
+  font-family: sans-serif;
+  overflow-x: hidden;
+}
+
+/* Секции на всю высоту экрана */
+.section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Стили звезд */
+.star {
+  position: absolute;
+  border-radius: 50%;
+  background: white;
+  opacity: 0.8;
+  animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: 0.2; }
+  to { opacity: 1; }
+}

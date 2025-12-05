@@ -1,0 +1,67 @@
+.header {
+  position: fixed;        /* шапка всегда сверху */
+  top: 0;
+  left: 0;
+  width: 95%;
+  height: 70px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 0 60px;
+
+  background: rgba(128, 0, 255, 0.25); /* прозрачный фиолетовый */
+  backdrop-filter: blur(10px);         /* стеклянный эффект */
+  -webkit-backdrop-filter: blur(10px);
+
+  /* z-index: 1000; */
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.nav {
+  display: flex;
+  gap: 30px;
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 16px;
+  position: relative;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #c77dff;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 0 20px;
+  }
+
+  .nav {
+    gap: 15px;
+  }
+
+  .nav a {
+    font-size: 14px;
+  }
+}
